@@ -25,7 +25,7 @@ class Motocicleta(
     marca: String,
     modelo: String,
     anio: Int,
-    val cilindrada: Int // Atributo propio de la clase Motocicleta (ej. 250 cc)
+    val cilindrada: Int 
 ) : Vehiculo(marca, modelo, anio) {
     override fun mostrarDatos() {
         super.mostrarDatos() 
